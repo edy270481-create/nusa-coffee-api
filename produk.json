@@ -1,0 +1,8 @@
+[
+  { "id": 1, "nama": "Americano", "harga": 10000, "kategori": "kopi", "gambar": "images/americano7.jpg" },
+  { "id": 2, "nama": "Espresso", "harga": 15000, "kategori": "kopi", "gambar": "images/kopi.jpg" },
+  { "id": 3, "nama": "Cappuccino", "harga": 20000, "kategori": "kopi", "gambar": "images/kopi1.jpg" },
+  { "id": 4, "nama": "Latte", "harga": 22000, "kategori": "kopi", "gambar": "images/kopi3.jpg" },
+  { "id": 5, "nama": "Mocha", "harga": 25000, "kategori": "kopi", "gambar": "images/mocha4.jpg" },
+  { "id": 6, "nama": "Lemon tea", "harga": 30000, "kategori": "teh", "gambar": "images/tea6.jpg" }
+]
