@@ -26,7 +26,7 @@ const JWT_SECRET = process.env.JWT_SECRET;
 
 const limiterGlobal = rateLimit({
     windowMs: 15 * 60 * 1000,
-    max: 100,
+    max: 100, 
     message: { pesan: "Terlalu banyak request. Silakan coba lagi nanti." },
     keyGenerator: (req, res) => {
         const ip = req.headers['x-real-ip'] || req.ip;
