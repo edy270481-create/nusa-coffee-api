@@ -28,6 +28,7 @@ const limiterGlobal = rateLimit({
     windowMs: 15 * 60 * 1000,
     max: 100, 
     message: { pesan: "Terlalu banyak request. Silakan coba lagi nanti." }
+    validate: false
 });
 app.use(limiterGlobal);// app.use(limiterGlobal);
 // limiterLogin,
@@ -36,6 +37,7 @@ const limiterLogin = rateLimit({
     windowMs: 15 * 60 * 1000,
     max: 5,
     message: { pesan: "Terlalu banyak percobaan login. Coba lagi setelah 15 menit." }
+    validate: false
 });
 
 function cekToken(req, res, next) {
