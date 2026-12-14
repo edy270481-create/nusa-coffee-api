@@ -3,7 +3,7 @@ const express = require("express");
 const cors = require("cors");
 const { Pool } = require("pg");
 const helmet = require("helmet");
-const { rateLimit, ipKeyGenerator } = require("express-rate-limit");
+const { rateLimit } = require("express-rate-limit");
 const { body, validationResult } = require("express-validator");
 const bcrypt = require("bcryptjs");
 const jwt = require("jsonwebtoken"); 
@@ -29,8 +29,7 @@ const limiterGlobal = rateLimit({
     max: 100, 
     message: { pesan: "Terlalu banyak request. Silakan coba lagi nanti." },
     keyGenerator: (req, res) => {
-        const ip = req.headers['x-real-ip'] || req.ip;
-        return ipKeyGenerator(ip);
+        return req.headers['x-real-ip'] || req.ip;
     }
 });
 app.use(limiterGlobal);
@@ -40,8 +39,7 @@ const limiterLogin = rateLimit({
     max: 5,
     message: { pesan: "Terlalu banyak percobaan login. Coba lagi setelah 15 menit." },
     keyGenerator: (req, res) => {
-        const ip = req.headers['x-real-ip'] || req.ip;
-        return ipKeyGenerator(ip);
+        return req.headers['x-real-ip'] || req.ip;
     }
 });
 
