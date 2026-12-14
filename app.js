@@ -30,8 +30,7 @@ const limiterGlobal = rateLimit({
     message: { pesan: "Terlalu banyak request. Silakan coba lagi nanti." }
     validate: false
 });
-app.use(limiterGlobal);// app.use(limiterGlobal);
-// limiterLogin,
+app.use(limiterGlobal);
 
 const limiterLogin = rateLimit({
     windowMs: 15 * 60 * 1000,
