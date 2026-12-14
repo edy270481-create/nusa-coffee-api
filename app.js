@@ -279,6 +279,5 @@ app.post("/checkout", cekToken, async (req, res) => {
 const PORT = process.env.PORT || 3000;
 app.listen(PORT, "0.0.0.0", () => {
     console.log(`Server Backend Nusa Coffee berjalan di port ${PORT}`);
-    console.log("Server Backend Nusa Coffee berjalan di port 3000");
     console.log("Sistem keamanan: JWT Auth Asli, RBAC, Helmet, Rate Limit, & Hashing Aktif!");
 });
