@@ -276,6 +276,11 @@ app.post("/checkout", cekToken, async (req, res) => {
     }
 });
 
+app.use((err, req, res, next) => {
+    console.error("Error tidak terduga:", err);
+    res.status(500).json({ pesan: "Terjadi kesalahan pada server." });
+});
+
 const PORT = process.env.PORT || 3000;
 app.listen(PORT, "0.0.0.0", () => {
     console.log(`Server Backend Nusa Coffee berjalan di port ${PORT}`);
